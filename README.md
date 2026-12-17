@@ -1,16 +1,26 @@
-## Hi there 👋
+### Hi, I'm Rachit 👋
 
-<!--
-**rachitgoyal1991/rachitgoyal1991** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Product manager who learned to code so engineers would stop saying *"it's not possible."*
+Now I write the PRD **and** the PR.
 
-Here are some ideas to get you started:
+**By day** I build insurance SaaS (yes, insurance can be fun; no, I won't explain the fine print).
+**By night** I teach AI agents to do my homework.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+#### 🛠️ What I'm building
+- **Insurance SaaS:** broker ERP workflows, built with Next.js + NestJS
+- **AI agents & MCP tools:** making Claude & friends useful on real codebases
+- **macOS-style docks for Windows:** because my Windows machine deserved a glow-up
+
+#### 🚢 Recent open-source work
+- **[Muelle](https://github.com/crafter-station/Muelle)** (Rust): split the menu bar layout into its own module, with tests, and added contributor docs → [my PRs](https://github.com/crafter-station/Muelle/pulls?q=author%3Arachitgoyal1991)
+- **[MacDock](https://github.com/rachitgoyal1991/MacDock)** (C#): 17 merged PRs and counting on a dock + menu bar + Spotlight shell for Windows 11
+
+#### 🧰 Tools I reach for
+`TypeScript` · `Next.js` · `NestJS` · `Rust` · `C#` · `Claude Code` · `MCP`
+
+#### 💬 Ask me about
+Turning a vague feature request into a shippable spec, or why your agent keeps hallucinating file paths.
+
+<sub>Fun fact: this README was drafted by an AI agent. I just took the credit.</sub>
