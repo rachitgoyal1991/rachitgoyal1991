@@ -13,6 +13,9 @@ Now I write the PRD **and** the PR.
 - **AI agents & MCP tools:** making Claude & friends useful on real codebases
 - **macOS-style docks for Windows:** because my Windows machine deserved a glow-up
 
+#### 🧠 My own project
+- **[memspine](https://github.com/rachitgoyal1991/memspine)** (TypeScript + Tauri): a local-first "decision OS" for AI agents. Locked decisions live in an Obsidian-style vault, show up as a 2D/3D graph, and agents read them over MCP before inventing policy. Basically a memory for agents that keep forgetting what we agreed on.
+
 #### 🚢 Recent open-source work
 - **[Muelle](https://github.com/crafter-station/Muelle)** (Rust): split the menu bar layout into its own module, with tests, and added contributor docs → [my PRs](https://github.com/crafter-station/Muelle/pulls?q=author%3Arachitgoyal1991)
 - **[MacDock](https://github.com/rachitgoyal1991/MacDock)** (C#): 17 merged PRs and counting on a dock + menu bar + Spotlight shell for Windows 11
