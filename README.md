@@ -17,11 +17,11 @@ Now I write the PRD **and** the PR.
 - **[memspine](https://github.com/rachitgoyal1991/memspine)** (TypeScript + Tauri): a local-first "decision OS" for AI agents. Locked decisions live in an Obsidian-style vault, show up as a 2D/3D graph, and agents read them over MCP before inventing policy. Basically a memory for agents that keep forgetting what we agreed on.
 
 #### 🚢 Recent open-source work
-- **[Muelle](https://github.com/crafter-station/Muelle)** (Rust): split the menu bar layout into its own module, with tests, and added contributor docs → [my PRs](https://github.com/crafter-station/Muelle/pulls?q=author%3Arachitgoyal1991)
-- **[MacDock](https://github.com/rachitgoyal1991/MacDock)** (C#): 17 merged PRs and counting on a dock + menu bar + Spotlight shell for Windows 11
+- **[Muelle](https://github.com/crafter-station/Muelle)** (Rust, 1.4k★): 3 merged PRs upstream, including splitting the menu bar layout into its own tested module and adding contributor docs → [my PRs](https://github.com/crafter-station/Muelle/pulls?q=author%3Arachitgoyal1991)
+- **[MacDock](https://github.com/rachitgoyal1991/MacDock)** (C#): my fork of a macOS-style dock + menu bar + Spotlight shell for Windows 11, where I've shipped 15+ features and fixes
 
 #### 🧰 Tools I reach for
-`TypeScript` · `Next.js` · `NestJS` · `Rust` · `C#` · `Claude Code` · `MCP`
+`TypeScript` · `Next.js` · `NestJS` · `Tauri` · `Rust` · `C#` · `Claude Code` · `MCP`
 
 #### 💬 Ask me about
 Turning a vague feature request into a shippable spec, or why your agent keeps hallucinating file paths.
